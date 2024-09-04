@@ -133,3 +133,41 @@ export async function load({ fetch }) {
 
 
 ###### 04.09
+
+## Demo
+
+**vite** = package manager
+
+**svelte.config.js** - vercel gegevens om te hosten toevoegen 
+
+**npm run build** genereert jouw website compiled in een build mapje (zoiets) 
+
+**static** = map met statische dingen, is net zoals de node/ejs public map. dingen als favicon, en global.css 
+
+**src** = hier word alles wat svelte doet gerenderd
+
+**src/app.html** = schil van de applicatie, hier link je de global stylesheet en andere dingen uit de static map. 
+
+**src/routes** = de pagina's/routes
+
+**src/lib** = componenten, herbruikbare delen
+
+**+page.svelte** = component waar alles samen komt, js, html, en css.
+
+**+page.server.js** = hier word data gefetcht
+
+**export let data** = haalt informatie op
+
+**nieuwe route**: maak mapje met naam van route (contact, about, etc), voeg hier +page.svelte aan toe. klaar.
+
+**dynamische route:** naam route tussen [ blokhaken ]
+
+[*zie demo*
+](https://github.com/joostf/squadpage-sveltekit/tree/main)
+
+## from scratch
+
+whois: https://fdnd.directus.app/items/person/ 
+
+demo: https://github.com/joostf/squadpage-sveltekit/tree/main
+
