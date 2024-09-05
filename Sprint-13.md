@@ -171,3 +171,18 @@ whois: https://fdnd.directus.app/items/person/
 
 demo: https://github.com/joostf/squadpage-sveltekit/tree/main
 
+
+***
+
+
+###### 05.09
+
+### Profilecard ontwerp
+
+<img width="844" alt="Screenshot 2024-09-05 at 13 31 12" src="https://github.com/user-attachments/assets/ef6d89b8-e89b-4f74-9b38-2ddb58fbfca4">
+
+#### Leervragen:
+
+1. Hoe kan ik three.js gebruiken met sveltekit? In welke folders zet ik welke files? 
+
+
